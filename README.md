@@ -32,12 +32,10 @@
 
 | # | Name | Affiliation | Email |
 |---|------|-------------|-------|
-| 1 | **Dr Yi Chen** | King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia | leo.chen@ieee.org |
+| 1 | **Dr Yi Chen** | King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia | yi.chen@kfupm.edu.sa |
 | 2 | **Dr Dehong Huo** | Newcastle University, UK | dehong.huo@newcastle.ac.uk |
 | 3 | **Dr Zhiqiang Chen** | Quzhou University, China | czq@qzc.edu.cn |
-
-> **Primary Contact:** leo.chen@ieee.org (Dr Yi Chen, Organiser 1)
-
+ 
 ---
 
 ## 2. 🏛️ About IEEE CEC 2027
